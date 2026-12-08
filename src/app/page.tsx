@@ -45,7 +45,7 @@ export default async function HomePage() {
         <section className="relative isolate overflow-hidden bg-[#111] text-[#f2f0eb]">
           <div
             aria-hidden="true"
-            className="absolute inset-0 z-0 bg-[url('/brand/nyc-black-white.png')] bg-cover bg-[center_48%] bg-no-repeat"
+            className="absolute inset-0 z-0 bg-[url('/brand/nyc-black-white.svg')] bg-cover bg-[center_48%] bg-no-repeat"
           />
           <div
             aria-hidden="true"
