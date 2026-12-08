@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 1050" role="img" aria-labelledby="title desc">
+<title id="title">Black and white New York City street scene</title>
+<desc id="desc">A dramatic monochrome illustration of a Manhattan avenue framed by tall buildings, with the Empire State Building in the distance.</desc>
+<defs>
+  <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#777"/><stop offset="1" stop-color="#171717"/></linearGradient>
+  <linearGradient id="road" x2="0" y2="1"><stop stop-color="#333"/><stop offset="1" stop-color="#050505"/></linearGradient>
+  <pattern id="windows" width="38" height="52" patternUnits="userSpaceOnUse"><rect x="7" y="8" width="15" height="26" fill="#d7d7d7" opacity=".48"/><rect x="25" y="8" width="7" height="26" fill="#090909" opacity=".75"/></pattern>
+  <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="table" tableValues="0 .14"/></feComponentTransfer><feBlend in="SourceGraphic" mode="soft-light"/></filter>
+</defs>
+<rect width="1800" height="1050" fill="url(#sky)"/>
+<path d="M0 400 180 290 330 370 480 250 620 380 760 310 900 400 1050 280 1210 390 1380 260 1540 380 1800 240V760H0Z" fill="#242424"/>
+<!-- distant skyline -->
+<g fill="#111" stroke="#aaa" stroke-opacity=".18">
+<path d="M690 500V345h75v-85h22v-70h12v70h22v85h55v155z"/>
+<path d="M820 500V320h90v-90h18v-90h10v90h18v90h55v180z"/>
+<path d="M1020 500V270h62v-80h15v-75h9v75h15v80h62v230z"/>
+<path d="M1200 500V335h95v-95h25v-80h12v80h25v95h65v165z"/>
+</g>
+<!-- left buildings -->
+<path d="M0 0h420l-30 1050H0Z" fill="#080808"/>
+<path d="M0 0h420l-30 1050H0Z" fill="url(#windows)" opacity=".6"/>
+<path d="M0 0h420l-30 1050H0" fill="none" stroke="#aaa" stroke-opacity=".45" stroke-width="10"/>
+<path d="M0 155 410 105M0 330 402 280M0 510 396 460M0 700 390 650" stroke="#bdbdbd" stroke-opacity=".38" stroke-width="12"/>
+<g stroke="#bbb" stroke-opacity=".55" stroke-width="8" fill="none">
+<path d="M70 180v720m0-600h260m-260 80h260m-260 80h260m-260 80h260m-260 80h260m-260 80h260"/>
+<path d="M95 180l240 540M335 180 95 720M90 300l245 540M335 300 90 840"/>
+</g>
+<!-- right buildings -->
+<path d="M1430 0h370v1050h-440z" fill="#050505"/>
+<path d="M1430 0h370v1050h-440z" fill="url(#windows)" opacity=".58"/>
+<path d="M1430 0h370v1050h-440" fill="none" stroke="#aaa" stroke-opacity=".38" stroke-width="12"/>
+<g stroke="#aaa" stroke-opacity=".42" fill="none" stroke-width="9">
+<path d="M1460 130h340M1450 300h350M1440 470h360M1430 650h370M1420 830h380"/>
+<path d="M1510 0v1000m100-1000v1000m100-1000v1000"/>
+</g>
+<!-- Empire State Building -->
+<g fill="#bdbdbd" stroke="#111" stroke-width="5">
+<path d="M820 720V480h35v-55h25v-70h24v-70h16v-95h8v-95h8v95h8v95h16v70h24v70h25v55h35v240z"/>
+<path d="M920 95h16V55h6V20h4v35h6v40z"/>
+</g>
+<g fill="#161616" opacity=".8">
+<path d="M840 500h190v220H840z"/>
+</g>
+<g stroke="#f3f3f3" stroke-opacity=".45" stroke-width="5">
+<path d="M855 490v220m30-260v260m30-320v320m30-365v365m30-320v320m30-260v260m30-220v220"/>
+<path d="M830 535h225M830 590h225M830 645h225"/>
+</g>
+<!-- avenue -->
+<path d="M360 1050 720 610h360l360 440z" fill="url(#road)"/>
+<path d="M720 610 360 1050M1080 610l360 440" stroke="#d0d0d0" stroke-opacity=".38" stroke-width="12"/>
+<path d="M895 680 870 1050M930 680 960 1050" stroke="#eee" stroke-opacity=".25" stroke-width="5" stroke-dasharray="45 35"/>
+<!-- cars -->
+<g fill="#c7c7c7" stroke="#080808" stroke-width="10">
+<path d="M505 850q15-45 80-55l115 10q45 15 60 70l-10 55H490z"/>
+<path d="M1110 810q20-35 65-40l80 5q42 10 55 55l-5 45h-205z"/>
+<path d="M770 735q8-25 40-30l50 5q30 10 38 38l-4 30H765z"/>
+</g>
+<g fill="#111"><path d="M560 815h150l35 45H530zM1150 790h100l35 35h-155zM800 720h75l18 25h-105z"/></g>
+<g fill="#fff" opacity=".9"><rect x="500" y="875" width="35" height="12"/><rect x="735" y="875" width="28" height="12"/><rect x="1110" y="835" width="22" height="10"/><rect x="1300" y="835" width="20" height="10"/></g>
+<!-- silhouettes -->
+<g fill="#030303">
+<path d="M250 1050q10-125 55-145 45 20 55 145zM285 900v-80q0-25 20-25t20 25v80z"/>
+<path d="M1510 1050q8-135 45-160 40 25 48 160zM1535 895v-80q0-24 20-24t20 24v80z"/>
+<path d="M1370 1050q5-85 32-100 28 15 33 100z"/>
+</g>
+<!-- wet reflections and grain -->
+<g stroke="#eee" stroke-opacity=".18" stroke-width="5">
+<path d="M420 1000h260m-200-40h160m410 45h260m-220-65h150M650 930h95m350-15h110"/>
+</g>
+<rect width="1800" height="1050" filter="url(#grain)" opacity=".4"/>
+<rect width="1800" height="1050" fill="none" stroke="#000" stroke-width="90" opacity=".35"/>
+</svg>
