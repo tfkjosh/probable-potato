@@ -43,30 +43,39 @@ export default async function HomePage() {
       <StoreHeader />
       <main>
         <section className="relative isolate overflow-hidden bg-[#111] text-[#f2f0eb]">
-          <div className="mx-auto grid min-h-[560px] max-w-7xl items-center gap-12 px-5 py-20 sm:px-8 lg:grid-cols-[1.1fr_0.9fr] lg:py-28">
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 z-0 bg-[url('/brand/nyc-black-white.png')] bg-cover bg-[center_48%] bg-no-repeat"
+          />
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 z-0 bg-gradient-to-r from-black/85 via-black/55 to-black/25"
+          />
+          <div
+            aria-hidden="true"
+            className="absolute inset-0 z-0 bg-gradient-to-t from-black/65 via-transparent to-black/15"
+          />
+          <div className="relative z-10 mx-auto flex min-h-[600px] max-w-7xl items-center px-5 py-24 sm:px-8 lg:min-h-[680px] lg:py-32">
             <div className="max-w-2xl">
-              <p className="mb-6 text-[10px] font-semibold uppercase tracking-[0.3em] text-white/50">
+              <p className="mb-6 text-[10px] font-semibold uppercase tracking-[0.3em] text-white/65">
                 HOODHOLIDAYZ · Future vintage / streetwear archive
               </p>
               <h1 className="text-5xl font-semibold uppercase leading-[0.94] tracking-[-0.065em] sm:text-6xl lg:text-7xl">
                 Worn before.
                 <br />
-                <span className="text-white/45">Built for next.</span>
+                <span className="text-white/55">Built for next.</span>
               </h1>
-              <p className="mt-7 max-w-md text-sm leading-7 text-white/60 sm:text-base">
+              <p className="mt-7 max-w-md text-sm leading-7 text-white/75 sm:text-base">
                 Rare finds, essential streetwear, and pieces with a past. Discover the next drop.
               </p>
-              <Link href="/collections" className="mt-9 inline-flex items-center gap-8 border-b border-white/70 pb-3 text-[10px] font-semibold uppercase tracking-[0.2em] text-white transition-opacity hover:opacity-60">
+              <Link href="/collections" className="mt-9 inline-flex items-center gap-8 border-b border-white/80 pb-3 text-[10px] font-semibold uppercase tracking-[0.2em] text-white transition-opacity hover:opacity-60">
                 Explore collections <span aria-hidden="true">↗</span>
               </Link>
             </div>
-            <div className="relative hidden aspect-[5/4] overflow-hidden border border-white/10 bg-[radial-gradient(ellipse_at_65%_35%,rgba(255,255,255,0.16),transparent_38%),linear-gradient(135deg,#292929,#111_55%,#454545)] lg:block">
-              <div className="absolute inset-0 bg-[linear-gradient(115deg,transparent_35%,rgba(255,255,255,0.08)_50%,transparent_65%)]" />
-              <div className="absolute bottom-8 left-8 border-l border-white/35 pl-4">
-                <p className="text-[9px] uppercase tracking-[0.25em] text-white/45">Independent fashion archive</p>
-                <p className="mt-2 text-2xl font-semibold uppercase tracking-[-0.04em] text-white">Find your next piece.</p>
-              </div>
-            </div>
+            <p className="absolute bottom-8 right-8 hidden text-right text-[9px] uppercase tracking-[0.25em] text-white/55 sm:block">
+              New York City
+              <span className="mt-1 block text-white/35">An independent fashion archive</span>
+            </p>
           </div>
         </section>
 
